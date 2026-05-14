@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <defs>
+    <!-- 玫瑰金漸變 -->
+    <linearGradient id="roseGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8B4B8"/>
+      <stop offset="50%" style="stop-color:#FF2D6F"/>
+      <stop offset="100%" style="stop-color:#D4AF37"/>
+    </linearGradient>
+    
+    <!-- 緋紅光暈 -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- 裝飾符號：抽象的「慾」字首筆畫，象徵私密與誘惑 -->
+  <g transform="translate(10, 10)" filter="url(#glow)">
+    <!-- 外框圓形 -->
+    <circle cx="20" cy="20" r="18" fill="none" stroke="url(#roseGold)" stroke-width="1.5" opacity="0.6"/>
+    
+    <!-- 內部抽象符號：心形+鎖的結合，象徵私密愉悅 -->
+    <path d="M20 8 
+             C20 8, 12 0, 8 8 
+             C4 16, 20 28, 20 28 
+             C20 28, 36 16, 32 8 
+             C28 0, 20 8, 20 8Z" 
+          fill="url(#roseGold)" opacity="0.9"/>
+    
+    <!-- 小鎖孔，象徵解鎖私密 -->
+    <circle cx="20" cy="16" r="2.5" fill="#12101A"/>
+    <path d="M18 16 L18 20 L22 20 L22 16" fill="#12101A"/>
+  </g>
+  
+  <!-- 中文品牌名：慾所 -->
+  <text x="55" y="32" 
+        font-family="'Noto Serif SC', 'PingFang SC', 'Microsoft YaHei', serif" 
+        font-size="28" 
+        font-weight="700" 
+        fill="url(#roseGold)"
+        letter-spacing="4"
+        filter="url(#glow)">
+    慾所
+  </text>
+  
+  <!-- 英文副標：YuSuo -->
+  <text x="55" y="48" 
+        font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" 
+        font-size="11" 
+        font-weight="300" 
+        fill="#E8B4B8" 
+        opacity="0.8"
+        letter-spacing="6">
+    YUSUO
+  </text>
+  
+  <!-- 底部裝飾線 -->
+  <line x1="55" y1="52" x2="130" y2="52" 
+        stroke="url(#roseGold)" 
+        stroke-width="0.5" 
+        opacity="0.4"/>
+</svg>
